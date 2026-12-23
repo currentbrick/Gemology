@@ -110,7 +110,7 @@
       {
         "model": {
           "type": "minecraft:model",
-          "model": "gemology:item/jasper/black"
+          "model": "gemology:item/jasper/zebra"
         },
         "when": 15
       }

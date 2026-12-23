@@ -19,14 +19,12 @@ import java.time.LocalDate;
 
 public class ModTabs {
 
-    // Create a Deferred Register to hold CreativeModeTabs which will all be registered under the "gemology" namespace
     public static final DeferredRegister<CreativeModeTab> CREATIVE_MODE_TABS = DeferredRegister.create(Registries.CREATIVE_MODE_TAB, Gemology.MODID);
 
 
 
-    // Creates a creative tab with the id "gemology:example_tab" for the example item, that is placed after the combat tab
-    public static final DeferredHolder<CreativeModeTab, CreativeModeTab> EXAMPLE_TAB = CREATIVE_MODE_TABS.register("example_tab", () -> CreativeModeTab.builder()
-            .title(Component.translatable("itemGroup.gemology")) //The language key for the title of your CreativeModeTab
+    public static final DeferredHolder<CreativeModeTab, CreativeModeTab> MOD_TAB = CREATIVE_MODE_TABS.register("mod_tab", () -> CreativeModeTab.builder()
+            .title(Component.translatable("itemGroup.gemology"))
             .withTabsBefore(CreativeModeTabs.COMBAT)
             .icon(() -> ModItems.TUNGSTEN_INGOT.get().getDefaultInstance())
             .displayItems((parameters, output) -> {
@@ -37,6 +35,9 @@ public class ModTabs {
                 output.accept(ModItems.TUNGSTEN_BLOCK.get());
                 output.accept(ModItems.TUNGSTEN_ORE.get());
                 output.accept(ModItems.DEEPSLATE_TUNGSTEN_ORE.get());
+
+                output.accept(ModItems.PRISMATIC_INGOT.get());
+                output.accept(ModItems.PRISMATIC_BLOCK.get());
 
                 output.accept(ModItems.RUINED_MARBLE_BLOCK.get());
                 output.accept(ModItems.RUINED_MARBLE_BRICK.get());

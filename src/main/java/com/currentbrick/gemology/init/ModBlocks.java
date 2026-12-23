@@ -24,6 +24,9 @@ public class ModBlocks {
     public static final DeferredBlock<Block> RAW_TUNGSTEN_BLOCK = BLOCKS.registerSimpleBlock("raw_tungsten_block",
             p -> p.ofFullCopy(Blocks.RAW_IRON_BLOCK));
 
+    public static final DeferredBlock<Block> PRISMATIC_BLOCK = BLOCKS.registerSimpleBlock("prismatic_block",
+            p -> p.ofFullCopy(Blocks.IRON_BLOCK));
+
     public static final DeferredBlock<Block> RUINED_MARBLE_BLOCK = BLOCKS.registerSimpleBlock("ruined_marble_block",
             p -> p.of().requiresCorrectToolForDrops().strength(1.5f, 6f).sound(SoundType.STONE));
 

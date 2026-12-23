@@ -6,6 +6,8 @@
   "block.gemology.tungsten_block": "Tungsten Block",
   "block.gemology.raw_tungsten_block": "Raw Tungsten Block",
 
+  "block.gemology.prismatic_block": "Prismatic Block",
+
   "block.gemology.ruined_marble_block": "Ruined Marble Block",
   "block.gemology.ruined_marble_brick": "Ruined Marble Brick",
   "block.gemology.ruined_marble_pillar": "Ruined Marble Pillar",
@@ -38,6 +40,22 @@
   "item.gemology.raw_tungsten": "Raw Tungsten",
   "item.gemology.tungsten_ingot": "Tungsten Ingot",
   "item.gemology.tungsten_nugget": "Tungsten Nugget",
+
+  "item.gemology.prismatic_ingot": "Prismatic Ingot",
+  "item.gemology.prismatic_pickaxe": "Prismatic Pickaxe",
+  "item.gemology.prismatic_axe": "Prismatic Axe",
+  "item.gemology.prismatic_shovel": "Prismatic Shovel",
+  "item.gemology.prismatic_hoe": "Prismatic Hoe",
+  "item.gemology.prismatic_sword": "Prismatic Sword",
+  "item.gemology.prismatic_spear": "Prismatic Spear",
+
+  "item.gemology.prismatic_upgrade_smithing_template": "Prismatic Upgrade",
+  "item.gemology.prismatic_upgrade.applies_to": "Diamond Equipment",
+  "item.gemology.prismatic_upgrade.ingredients": "Prismatic Ingot",
+  "item.gemology.prismatic_upgrade.base_slot_description": "Add diamond equipment",
+  "item.gemology.prismatic_upgrade.additions_slot_description": "Add a Prismatic Ingot",
+
+
 
   "item.gemology.white_chroma": "White Chroma",
   "item.gemology.orange_chroma": "Orange Chroma",

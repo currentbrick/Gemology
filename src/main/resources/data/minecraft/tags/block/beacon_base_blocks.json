@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "gemology:tungsten_block",
+    "gemology:prismatic_block"
+  ]
+}

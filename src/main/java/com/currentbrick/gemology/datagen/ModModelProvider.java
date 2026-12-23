@@ -58,6 +58,8 @@ public class ModModelProvider extends ModelProvider {
         blockModels.createTrivialCube(ModBlocks.TUNGSTEN_BLOCK.get());
         blockModels.createTrivialCube(ModBlocks.RAW_TUNGSTEN_BLOCK.get());
 
+        blockModels.createTrivialCube(ModBlocks.PRISMATIC_BLOCK.get());
+
         blockModels.createTrivialCube(ModBlocks.RUINED_MARBLE_BLOCK.get());
         blockModels.createTrivialCube(ModBlocks.RUINED_MARBLE_BRICK.get());
         blockModels.createTrivialCube(ModBlocks.SMOOTH_RUINED_MARBLE.get());
@@ -73,6 +75,19 @@ public class ModModelProvider extends ModelProvider {
         itemModels.generateFlatItem(ModItems.TUNGSTEN_NUGGET.get(), ModelTemplates.FLAT_ITEM);
 
         itemModels.generateFlatItem(ModItems.PRISMATIC_INGOT.get(), ModelTemplates.FLAT_ITEM);
+
+        itemModels.generateFlatItem(ModItems.PRISMATIC_SWORD.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModels.generateFlatItem(ModItems.PRISMATIC_PICKAXE.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModels.generateFlatItem(ModItems.PRISMATIC_AXE.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModels.generateFlatItem(ModItems.PRISMATIC_SHOVEL.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModels.generateFlatItem(ModItems.PRISMATIC_HOE.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModels.generateFlatItem(ModItems.PRISMATIC_SPEAR.get(), ModelTemplates.FLAT_ITEM);
+
+        ModelTemplates.SPEAR_IN_HAND.create(
+                Identifier.fromNamespaceAndPath(Gemology.MODID, "item/prismatic_spear_in_hand"),
+                new TextureMapping().put(TextureSlot.LAYER0, new Material(Identifier.fromNamespaceAndPath(Gemology.MODID, "item/prismatic_spear_in_hand"))),
+                itemModels.modelOutput
+        );
 
         itemModels.generateFlatItem(ModItems.WHITE_CHROMA.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.LIGHT_GRAY_CHROMA.get(), ModelTemplates.FLAT_ITEM);

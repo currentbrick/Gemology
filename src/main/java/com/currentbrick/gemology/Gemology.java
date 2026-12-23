@@ -23,7 +23,9 @@ import net.minecraft.nbt.CompoundTag;
 import net.minecraft.resources.Identifier;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.entity.item.ItemEntity;
+import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Items;
 import net.minecraft.world.level.storage.loot.parameters.LootContextParamSets;
 import net.neoforged.neoforge.data.event.GatherDataEvent;
 import net.neoforged.neoforge.event.AddServerReloadListenersEvent;
@@ -102,8 +104,38 @@ public class Gemology {
     }
 
     private void addCreative(BuildCreativeModeTabContentsEvent event) {
-        if (event.getTabKey() == CreativeModeTabs.BUILDING_BLOCKS) {
-            //event.accept(ModItems.EXAMPLE_BLOCK_ITEM);
+        if (event.getTabKey() == CreativeModeTabs.TOOLS_AND_UTILITIES) {
+
+            event.insertAfter(Items.NETHERITE_HOE.getDefaultInstance(),
+                    ModItems.PRISMATIC_SHOVEL.get().getDefaultInstance(),
+                    CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+
+            event.insertAfter(ModItems.PRISMATIC_SHOVEL.get().getDefaultInstance(),
+                    ModItems.PRISMATIC_PICKAXE.get().getDefaultInstance(),
+                    CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+
+            event.insertAfter(ModItems.PRISMATIC_PICKAXE.get().getDefaultInstance(),
+                    ModItems.PRISMATIC_AXE.get().getDefaultInstance(),
+                    CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+
+            event.insertAfter(ModItems.PRISMATIC_AXE.get().getDefaultInstance(),
+                    ModItems.PRISMATIC_HOE.get().getDefaultInstance(),
+                    CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+        }
+
+        if (event.getTabKey() == CreativeModeTabs.COMBAT) {
+
+            event.insertAfter(Items.NETHERITE_SWORD.getDefaultInstance(),
+                    ModItems.PRISMATIC_SWORD.get().getDefaultInstance(),
+                    CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+
+            event.insertAfter(Items.NETHERITE_AXE.getDefaultInstance(),
+                    ModItems.PRISMATIC_AXE.get().getDefaultInstance(),
+                    CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+
+            event.insertAfter(Items.NETHERITE_SPEAR.getDefaultInstance(),
+                    ModItems.PRISMATIC_SPEAR.get().getDefaultInstance(),
+                    CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
         }
     }
 

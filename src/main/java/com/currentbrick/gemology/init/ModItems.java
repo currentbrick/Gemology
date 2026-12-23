@@ -4,15 +4,18 @@ import com.currentbrick.gemology.Gemology;
 import com.currentbrick.gemology.item.*;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.registries.Registries;
+import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.item.SmithingTemplateItem;
 import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
 import java.util.HashMap;
+import java.util.List;
 import java.util.Map;
 
 public class ModItems {
@@ -34,6 +37,48 @@ public class ModItems {
                     )
             );
 
+    public static final DeferredItem<Item> PRISMATIC_SWORD = ITEMS.registerItem("prismatic_sword",
+            p -> new Item(p.sword(ModTiers.PRISMATIC, 6.5f, -2.4f)));
+
+    public static final DeferredItem<Item> PRISMATIC_PICKAXE = ITEMS.registerItem("prismatic_pickaxe",
+            p -> new Item(p.pickaxe(ModTiers.PRISMATIC, 2f, -2.8f)));
+
+    public static final DeferredItem<Item> PRISMATIC_SHOVEL = ITEMS.registerItem("prismatic_shovel",
+            p -> new Item(p.shovel(ModTiers.PRISMATIC, 2.5f, -3f)));
+
+    public static final DeferredItem<Item> PRISMATIC_AXE = ITEMS.registerItem("prismatic_axe",
+            p -> new Item(p.axe(ModTiers.PRISMATIC, 8.5f, -3.1f)));
+
+    public static final DeferredItem<Item> PRISMATIC_HOE = ITEMS.registerItem("prismatic_hoe",
+            p -> new Item(p.hoe(ModTiers.PRISMATIC, -3f, 0f)));
+
+    public static final DeferredItem<Item> PRISMATIC_SPEAR = ITEMS.registerItem("prismatic_spear",
+            p -> new Item(p.spear(ModTiers.PRISMATIC, 0.85f, 0.85f, 0.65f, 4.0f, 9.0f, 8.25f, 5.1f, 12.5f, 4.6f)));
+
+    public static final DeferredItem<Item> PRISMATIC_UPGRADE_SMITHING_TEMPLATE =
+            ITEMS.registerItem("prismatic_upgrade_smithing_template",
+                    props -> new SmithingTemplateItem(
+                            Component.translatable("item.gemology.prismatic_upgrade.applies_to"),
+                            Component.translatable("item.gemology.prismatic_upgrade.ingredients"),
+                            Component.translatable("item.gemology.prismatic_upgrade.base_slot_description"),
+                            Component.translatable("item.gemology.prismatic_upgrade.additions_slot_description"),
+                            List.of(
+                                    Identifier.withDefaultNamespace("container/slot/helmet"),
+                                    Identifier.withDefaultNamespace("container/slot/sword"),
+                                    Identifier.withDefaultNamespace("container/slot/chestplate"),
+                                    Identifier.withDefaultNamespace("container/slot/pickaxe"),
+                                    Identifier.withDefaultNamespace("container/slot/leggings"),
+                                    Identifier.withDefaultNamespace("container/slot/axe"),
+                                    Identifier.withDefaultNamespace("container/slot/boots"),
+                                    Identifier.withDefaultNamespace("container/slot/hoe"),
+                                    Identifier.withDefaultNamespace("container/slot/shovel"),
+                                    Identifier.withDefaultNamespace("container/slot/spear")
+                            ),
+                            List.of(
+                                    Identifier.withDefaultNamespace("container/slot/ingot")
+                            ),
+                            props.stacksTo(64)
+                    ));
 
     public static final DeferredItem<Item> WHITE_CHROMA = registerChroma("white_chroma");
     public static final DeferredItem<Item> LIGHT_GRAY_CHROMA = registerChroma("light_gray_chroma");
@@ -83,6 +128,8 @@ public class ModItems {
     public static final DeferredItem<BlockItem> DEEPSLATE_TUNGSTEN_ORE = ITEMS.registerSimpleBlockItem("deepslate_tungsten_ore", ModBlocks.DEEPSLATE_TUNGSTEN_ORE);
     public static final DeferredItem<BlockItem> TUNGSTEN_BLOCK = ITEMS.registerSimpleBlockItem("tungsten_block", ModBlocks.TUNGSTEN_BLOCK);
     public static final DeferredItem<BlockItem> RAW_TUNGSTEN_BLOCK = ITEMS.registerSimpleBlockItem("raw_tungsten_block", ModBlocks.RAW_TUNGSTEN_BLOCK);
+
+    public static final DeferredItem<BlockItem> PRISMATIC_BLOCK = ITEMS.registerSimpleBlockItem("prismatic_block", ModBlocks.PRISMATIC_BLOCK);
 
     public static final DeferredItem<BlockItem> RUINED_MARBLE_BLOCK = ITEMS.registerSimpleBlockItem("ruined_marble_block", ModBlocks.RUINED_MARBLE_BLOCK);
     public static final DeferredItem<BlockItem> RUINED_MARBLE_BRICK = ITEMS.registerSimpleBlockItem("ruined_marble_brick", ModBlocks.RUINED_MARBLE_BRICK);
