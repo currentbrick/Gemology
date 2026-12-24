@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "gemology:prismatic_ingot",
+    "gemology:prismatic_ingot",
+    "gemology:prismatic_ingot",
+    "gemology:prismatic_ingot",
+    "gemology:prismatic_ingot",
+    "gemology:prismatic_ingot",
+    "gemology:prismatic_ingot",
+    "gemology:prismatic_ingot",
+    "gemology:prismatic_ingot"
+  ],
+  "result": {
+    "id": "gemology:prismatic_block"
+  }
+}

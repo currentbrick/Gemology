@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": "gemology:prismatic_ingot",
+  "base": "minecraft:diamond_hoe",
+  "result": {
+    "id": "gemology:prismatic_hoe"
+  },
+  "template": "gemology:prismatic_upgrade_smithing_template"
+}

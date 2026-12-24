@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": "gemology:prismatic_ingot",
+  "base": "minecraft:diamond_spear",
+  "result": {
+    "id": "gemology:prismatic_spear"
+  },
+  "template": "gemology:prismatic_upgrade_smithing_template"
+}

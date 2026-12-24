@@ -135,6 +135,35 @@ public class ModRecipeProvider extends RecipeProvider {
                 .define('C', ModItems.PRISMATIC_CHROMA.get())
                 .unlockedBy("has_tungsten_ingot", has(ModItems.TUNGSTEN_INGOT.get()))
                 .save(output);
+
+        ShapelessRecipeBuilder.shapeless(items, RecipeCategory.MISC, ModItems.PRISMATIC_BLOCK.get())
+                .requires(ModItems.PRISMATIC_INGOT.get(), 9)
+                .unlockedBy("has_prismatic_ingot", has(ModItems.PRISMATIC_INGOT.get()))
+                .save(output);
+
+        ShapelessRecipeBuilder.shapeless(items, RecipeCategory.MISC, ModItems.PRISMATIC_INGOT.get(), 9)
+                .requires(ModItems.PRISMATIC_BLOCK.get())
+                .unlockedBy("has_prismatic_block", has(ModItems.PRISMATIC_BLOCK.get()))
+                .save(output, "gemology:prismatic_ingots_from_block");
+
+        prismaticSmithing(Items.DIAMOND_SWORD, ModItems.PRISMATIC_SWORD.get(), "sword");
+        prismaticSmithing(Items.DIAMOND_PICKAXE, ModItems.PRISMATIC_PICKAXE.get(), "pickaxe");
+        prismaticSmithing(Items.DIAMOND_AXE, ModItems.PRISMATIC_AXE.get(), "axe");
+        prismaticSmithing(Items.DIAMOND_SHOVEL, ModItems.PRISMATIC_SHOVEL.get(), "shovel");
+        prismaticSmithing(Items.DIAMOND_HOE, ModItems.PRISMATIC_HOE.get(), "hoe");
+        prismaticSmithing(Items.DIAMOND_SPEAR, ModItems.PRISMATIC_SPEAR.get(), "spear");
+    }
+
+    private void prismaticSmithing(Item base, Item result, String name) {
+        SmithingTransformRecipeBuilder.smithing(
+                        Ingredient.of(ModItems.PRISMATIC_UPGRADE_SMITHING_TEMPLATE.get()),
+                        Ingredient.of(base),
+                        Ingredient.of(ModItems.PRISMATIC_INGOT.get()),
+                        RecipeCategory.TOOLS,
+                        result
+                )
+                .unlocks("has_prismatic_ingot", has(ModItems.PRISMATIC_INGOT.get()))
+                .save(output, "gemology:prismatic_" + name + "_smithing");
     }
 
     public static MultiRegistryBootstrap create() {

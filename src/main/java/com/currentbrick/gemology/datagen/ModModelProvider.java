@@ -81,13 +81,15 @@ public class ModModelProvider extends ModelProvider {
         itemModels.generateFlatItem(ModItems.PRISMATIC_AXE.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
         itemModels.generateFlatItem(ModItems.PRISMATIC_SHOVEL.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
         itemModels.generateFlatItem(ModItems.PRISMATIC_HOE.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
-        itemModels.generateFlatItem(ModItems.PRISMATIC_SPEAR.get(), ModelTemplates.FLAT_ITEM);
+        //itemModels.generateFlatItem(ModItems.PRISMATIC_SPEAR.get(), ModelTemplates.FLAT_ITEM);
 
         ModelTemplates.SPEAR_IN_HAND.create(
                 Identifier.fromNamespaceAndPath(Gemology.MODID, "item/prismatic_spear_in_hand"),
                 new TextureMapping().put(TextureSlot.LAYER0, new Material(Identifier.fromNamespaceAndPath(Gemology.MODID, "item/prismatic_spear_in_hand"))),
                 itemModels.modelOutput
         );
+
+        itemModels.generateFlatItem(ModItems.PRISMATIC_UPGRADE_SMITHING_TEMPLATE.get(), ModelTemplates.FLAT_ITEM);
 
         itemModels.generateFlatItem(ModItems.WHITE_CHROMA.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.LIGHT_GRAY_CHROMA.get(), ModelTemplates.FLAT_ITEM);
@@ -255,5 +257,11 @@ public class ModModelProvider extends ModelProvider {
                 .filter(holder -> !holder.is(ModBlocks.TOXIC_MOSS.getKey())
 
         );
+    }
+
+    @Override
+    protected Stream<? extends Holder<Item>> getKnownItems() {
+        return super.getKnownItems().filter(holder ->
+                !holder.is(ModItems.PRISMATIC_SPEAR.getKey()));
     }
 }
