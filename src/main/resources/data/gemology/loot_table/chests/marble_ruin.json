@@ -365,6 +365,10 @@
             }
           ],
           "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "gemology:prismatic_upgrade_smithing_template"
         }
       ],
       "condition": {

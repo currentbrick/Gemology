@@ -69,6 +69,7 @@ public class ModModelProvider extends ModelProvider {
 
         blockModels.createTrivialCube(ModBlocks.DRAINED_SOIL.get());
         blockModels.createTrivialCube(ModBlocks.DRAINED_STONE.get());
+        blockModels.createCrossBlock(ModBlocks.TOXIC_MOSS.get(), BlockModelGenerators.PlantType.NOT_TINTED);
 
         itemModels.generateFlatItem(ModItems.RAW_TUNGSTEN.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.TUNGSTEN_INGOT.get(), ModelTemplates.FLAT_ITEM);

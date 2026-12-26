@@ -1,3 +1,4 @@
 {
-  "parent": "gemology:block/white_chroma_crystal"
+  "parent": "gemology:block/white_chroma_crystal",
+  "gui_light": "front"
 }

@@ -213,6 +213,9 @@ public class EntityGem extends Monster implements GeoAnimatable, Container, Menu
 
         for (GemPaletteGenerator.PaletteType type : GemPaletteGenerator.PaletteType.values()) {
 
+            if (type == GemPaletteGenerator.PaletteType.OUTFIT) return;
+            if (type == GemPaletteGenerator.PaletteType.INSIGNIA) return;
+
             String paletteName = switch (type) {
                 case SKIN -> "skin_palette.png";
                 case HAIR -> "hair_palette.png";

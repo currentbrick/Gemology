@@ -1,3 +1,4 @@
 {
-  "parent": "gemology:block/pink_chroma_crystal"
+  "parent": "gemology:block/pink_chroma_crystal",
+  "gui_light": "front"
 }

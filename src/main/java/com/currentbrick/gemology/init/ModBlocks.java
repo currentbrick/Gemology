@@ -49,7 +49,7 @@ public class ModBlocks {
             p -> new DrainedBlock(p.strength(0.5F).randomTicks()));
 
     public static final DeferredBlock<Block> TOXIC_MOSS = BLOCKS.registerBlock("toxic_moss",
-            p -> new ToxicMossBlock(p.strength(0.5F).randomTicks()));
+            p -> new ToxicMossBlock(p.strength(0.5F).randomTicks().noCollision().noOcclusion()));
 
 
     public static final DeferredBlock<Block> INCUBATOR = BLOCKS.registerBlock("incubator",
